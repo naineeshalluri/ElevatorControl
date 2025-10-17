@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naine\\OneDrive - University of Bedfordshire\\Desktop\\ElevatorControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECF77EBA-4B6E-4FD8-8BE3-D94E774AC3A6}|ElevatorControl\\ElevatorControl.csproj|c:\\users\\naine\\onedrive - university of bedfordshire\\desktop\\elevatorcontrol\\elevatorcontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECF77EBA-4B6E-4FD8-8BE3-D94E774AC3A6}|ElevatorControl\\ElevatorControl.csproj|solutionrelative:elevatorcontrol\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECF77EBA-4B6E-4FD8-8BE3-D94E774AC3A6}|ElevatorControl\\ElevatorControl.csproj|C:\\Users\\naine\\OneDrive - University of Bedfordshire\\Desktop\\ElevatorControl\\elevatorcontrol\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECF77EBA-4B6E-4FD8-8BE3-D94E774AC3A6}|ElevatorControl\\ElevatorControl.csproj|solutionrelative:elevatorcontrol\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\naine\\OneDrive - University of Bedfordshire\\Desktop\\ElevatorControl\\ElevatorControl\\Form1.cs",
+              "RelativeDocumentMoniker": "ElevatorControl\\Form1.cs",
+              "ToolTip": "C:\\Users\\naine\\OneDrive - University of Bedfordshire\\Desktop\\ElevatorControl\\ElevatorControl\\Form1.cs",
+              "RelativeToolTip": "ElevatorControl\\Form1.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAcwGABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T14:47:33.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\naine\\OneDrive - University of Bedfordshire\\Desktop\\ElevatorControl\\ElevatorControl\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ElevatorControl\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\naine\\OneDrive - University of Bedfordshire\\Desktop\\ElevatorControl\\ElevatorControl\\Form1.Designer.cs",
+              "RelativeToolTip": "ElevatorControl\\Form1.Designer.cs",
+              "ViewState": "AgIAAOMBAAAAAAAAAAAYwAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T11:33:59.041Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
